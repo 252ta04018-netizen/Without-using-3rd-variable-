@@ -1,2 +1,8 @@
-# Without-using-3rd-variable-
-This Python program swaps the values of two variables without using a third variable. It uses Python’s multiple assignment feature to exchange the values directly.
+a = 10
+b = 20
+
+a, b = b, a
+
+print("After swapping:")
+print("a =", a)
+print("b =", b)
